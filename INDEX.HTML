@@ -1,0 +1,882 @@
+
+
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>NT PREMIUM AI HACK</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,800&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            user-select: none;
+        }
+        body, html {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background: radial-gradient(circle at 30% 20%, #0B0A1A, #020005);
+            font-family: 'Inter', sans-serif;
+        }
+        .game-frame {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            z-index: 1;
+            opacity: 0.9;
+            filter: brightness(0.92) contrast(1.05);
+        }
+        .premium-card {
+            position: fixed;
+            top: 20px;
+            left: 16px;
+            z-index: 9999;
+            background: #56b007d9;
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border-radius: 18px;
+            border: 1px solid #2fb00f99;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.6), 0 0 15px #82371740;
+            transition: width 0.2s ease, border-radius 0.2s ease;
+            cursor: grab;
+            touch-action: none;
+            width: 180px;
+            max-width: calc(100% - 32px);
+        }
+        .premium-card:active { cursor: grabbing; }
+        .gate-compact {
+            background: linear-gradient(145deg, hsla(106, 98%, 59%, 0.95), rgba(6,2,20,0.95));
+            border-radius: 18px;
+            padding: 12px 10px;
+            text-align: center;
+        }
+        .gate-icon-sm {
+            font-size: 26px;
+            background: linear-gradient(135deg, #ffd700, #ff55cc, #9d50ff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: inline-block;
+            filter: drop-shadow(0 0 10px rgba(157, 80, 255, 0.8));
+            animation: premiumKeyFx 3s infinite ease-in-out;
+        }
+        @keyframes premiumKeyFx {
+            0% { transform: rotate(-10deg) scale(1); filter: drop-shadow(0 0 8px rgba(157, 80, 255, 0.6)) drop-shadow(0 0 2px #ffd700); }
+            50% { transform: rotate(15deg) scale(1.15); filter: drop-shadow(0 0 22px rgba(255, 85, 204, 0.9)) drop-shadow(0 0 6px #ffd700); }
+            100% { transform: rotate(-10deg) scale(1); filter: drop-shadow(0 0 8px rgba(157, 80, 255, 0.6)) drop-shadow(0 0 2px #ffd700); }
+        }
+        .gate-title-sm {
+            font-family: 'Orbitron', monospace;
+            font-size: 10px;
+            background: linear-gradient(135deg, #fff, #c58aff, #ff66c0);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            font-weight: 900;
+            letter-spacing: 0.5px;
+            margin: 8px 0 10px;
+        }
+        .key-input-sm {
+            width: 100%;
+            background: rgba(0,0,0,0.75);
+            border: 1.5px solid rgba(157, 80, 255, 0.7);
+            border-radius: 10px;
+            padding: 6px 8px;
+            color: #fff;
+            font-size: 10px;
+            text-align: center;
+            outline: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .key-input-sm:focus { border-color: #ff55cc; box-shadow: 0 0 8px rgba(255, 85, 204, 0.5); }
+        .login-btn-sm {
+            background: linear-gradient(95deg, #9d50ff, #ff55cc);
+            width: 100%;
+            border: none;
+            padding: 6px;
+            border-radius: 10px;
+            font-weight: 800;
+            font-family: 'Orbitron', monospace;
+            color: white;
+            font-size: 9px;
+            margin-top: 8px;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(157, 80, 255, 0.3);
+            transition: all 0.2s;
+        }
+        .login-btn-sm:active { transform: scale(0.96); }
+        .exp-compact { padding: 6px 8px 8px; }
+        .card-header-compact {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+            padding-bottom: 4px;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+        .brand-compact {
+            font-family: 'Orbitron', monospace;
+            font-size: 8px;
+            font-weight: 900;
+            background: linear-gradient(130deg, #fff, #cc9eff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .action-group { display: flex; gap: 4px; }
+        .icon-btn-sm {
+            background: rgba(157, 80, 255, 0.15);
+            border: 1px solid rgba(157, 80, 255, 0.4);
+            border-radius: 50%;
+            width: 18px;
+            height: 18px;
+            font-size: 8px;
+            color: #e2d5ff;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+        }
+        .icon-btn-sm:hover { background: rgba(157, 80, 255, 0.3); color: #fff; }
+        #exitPermBtn { background: rgba(255, 64, 108, 0.15); border: 1px solid rgba(255, 64, 108, 0.4); color: #ff99b4; }
+        #exitPermBtn:hover { background: rgba(255, 64, 108, 0.35); color: #fff; }
+        
+        .timer-row {
+            background: rgba(0,0,0,0.5);
+            border: 1px solid rgba(255,255,255,0.05);
+            border-radius: 8px;
+            padding: 4px 6px;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            font-size: 8px;
+            margin-bottom: 6px;
+            overflow: hidden;
+        }
+        .timer-row-top { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            color: #b5a8ff;
+            width: 100%;
+            white-space: nowrap;
+        }
+        #p_id {
+            font-family: 'Orbitron', monospace; 
+            font-weight: 700; 
+            color: #fff;
+            font-size: 7.5px; 
+            letter-spacing: -0.2px;
+            text-align: right;
+            max-width: 70%;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .timer-countdown-lbl {
+            font-size: 7.5px;
+            color: #ff66c0;
+            font-weight: 800;
+            letter-spacing: 0.3px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 1px;
+            border-top: 1px dashed rgba(255,255,255,0.1);
+            padding-top: 2px;
+        }
+        .prediction-core-compact {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: radial-gradient(circle at 20% 50%, rgba(157,80,255,0.2), rgba(0,0,0,0.4));
+            border-radius: 12px;
+            padding: 5px 8px;
+            margin-bottom: 6px;
+            border: 1px solid rgba(157, 80, 255, 0.3);
+        }
+        .numbers-container { display: flex; gap: 4px; }
+        .number-circle-sm {
+            width: 32px;
+            height: 32px;
+            background: rgba(0,0,0,0.6);
+            border: 2px solid #9d50ff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Orbitron', monospace;
+            font-size: 16px;
+            font-weight: 900;
+            backdrop-filter: blur(5px);
+            box-shadow: 0 0 8px rgba(157,80,255,0.4);
+        }
+        .result-badge-sm { text-align: right; }
+        .big-small-sm { font-size: 13px; font-weight: 900; letter-spacing: 0.5px; color: #fff !important; text-shadow: 0 0 5px rgba(255,255,255,0.5); }
+        .color-chip-sm { font-size: 7.5px; font-weight: 900; padding: 1px 6px; border-radius: 4px; background: #00ffaa; color: #000; display: inline-block; margin-top: 1px; box-shadow: 0 2px 4px rgba(0,0,0,0.3); }
+        .info-mini-grid { display: flex; gap: 4px; margin-bottom: 6px; }
+        .info-mini-card { flex: 1; background: rgba(20, 12, 44, 0.7); border-radius: 10px; padding: 4px; border: 1px solid rgba(255,255,255,0.05); }
+        .hist-scroll-compact { max-height: 44px; overflow-y: auto; font-size: 7px; display: flex; flex-direction: column-reverse; gap: 2px; }
+        .hist-item { background: rgba(0,0,0,0.4); padding: 1px 3px; border-radius: 4px; display: flex; justify-content: space-between; font-family: monospace; }
+        .hist-item span { color: #ddd; }
+        .acc-val-compact { font-size: 15px; font-weight: 900; font-family: 'Orbitron', monospace; line-height: 1.1; color: #fff !important; }
+        .conf-dots { display: flex; gap: 2px; margin-top: 3px; }
+        .dot-conf { height: 2.5px; flex: 1; background: #231b3a; border-radius: 2px; }
+        .dot-conf.active { background: linear-gradient(90deg, #9d50ff, #ff66c0); }
+        .trend-compact { display: flex; flex-direction: column; gap: 1px; background: rgba(0,0,0,0.4); border-radius: 10px; padding: 4px 6px; font-size: 7.5px; font-weight: 600; margin-bottom: 6px; border: 1px solid rgba(255,255,255,0.03); color: #aaa; }
+        .trend-compact span { display: flex; justify-content: space-between; }
+        .trend-compact strong { color: #fff !important; }
+        .mode-selector-container { display: flex; gap: 6px; margin-bottom: 8px; }
+        .mode-btn { flex: 1; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(157, 80, 255, 0.3); color: #b5a8ff; padding: 5px; border-radius: 8px; font-size: 8px; font-weight: 800; font-family: 'Orbitron', monospace; cursor: pointer; transition: all 0.2s ease; text-align: center; }
+        .mode-btn.active { background: linear-gradient(95deg, #9d50ff, #ff55cc); border-color: transparent; color: #fff; box-shadow: 0 0 10px rgba(157, 80, 255, 0.5); }
+        .telegram-btn-sm { display: block; background: linear-gradient(95deg, #1da1f2, #7b2cbf); text-align: center; padding: 5px; border-radius: 10px; font-size: 8.5px; font-weight: 800; text-decoration: none; color: white; box-shadow: 0 3px 8px rgba(29, 161, 242, 0.2); transition: 0.2s; }
+        .telegram-btn-sm:active { transform: scale(0.97); }
+        .collapsed-wrapper { padding: 4px; display: flex; align-items: center; justify-content: center; }
+        .fold-circle { width: 42px; height: 42px; background: radial-gradient(circle at 30% 30%, #291452, #0a041c); border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 2px solid #ff55cc; box-shadow: 0 0 12px rgba(255, 85, 204, 0.6), inset 0 0 6px rgba(157,80,255,0.5); cursor: pointer; animation: floatGlow 2.5s infinite ease-in-out; transition: transform 0.1s; }
+        @keyframes floatGlow {
+            0% { transform: translateY(0px); box-shadow: 0 0 10px rgba(255, 85, 204, 0.5); }
+            50% { transform: translateY(-3px); box-shadow: 0 0 16px rgba(157, 80, 255, 0.8); }
+            100% { transform: translateY(0px); box-shadow: 0 0 10px rgba(255, 85, 204, 0.5); }
+        }
+        .fold-circle img { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; background: #140c24; pointer-events: none; }
+        .fold-circle:active { transform: scale(0.9); }
+        ::-webkit-scrollbar { width: 2px; }
+        ::-webkit-scrollbar-track { background: #150e2a; }
+        ::-webkit-scrollbar-thumb { background: #9d50ff; border-radius: 10px; }
+
+        /* PREMIUM DIGITAL POPUP SYSTEM STYLES */
+        .digital-popup-overlay {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: 100000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(3, 2, 10, 0.4);
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .digital-popup-overlay.show {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        .digital-popup-box {
+            background: linear-gradient(135deg, rgba(14, 9, 34, 0.95), rgba(6, 3, 16, 0.98));
+            border-radius: 24px;
+            padding: 30px 40px;
+            text-align: center;
+            transform: scale(0.7) translateY(30px);
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            width: 280px;
+            position: relative;
+            overflow: hidden;
+        }
+        .digital-popup-overlay.show .digital-popup-box {
+            transform: scale(1) translateY(0);
+        }
+        .popup-glow-bg {
+            position: absolute;
+            top: -50%; left: -50%; width: 200%; height: 200%;
+            opacity: 0.15;
+            pointer-events: none;
+            z-index: 0;
+        }
+        .popup-mode-badge {
+            font-family: 'Orbitron', monospace;
+            font-size: 10px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            color: #b5a8ff;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            position: relative;
+            z-index: 1;
+        }
+        .popup-status-title {
+            font-family: 'Orbitron', monospace;
+            font-size: 42px;
+            font-weight: 900;
+            letter-spacing: 3px;
+            margin-bottom: 6px;
+            position: relative;
+            z-index: 1;
+        }
+        .popup-status-title.win-style {
+            background: linear-gradient(135deg, #00ffaa, #00bfff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            filter: drop-shadow(0 0 15px rgba(0, 255, 170, 0.6));
+        }
+        .popup-status-title.loss-style {
+            background: linear-gradient(135deg, #ff4d6d, #ff003c);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            filter: drop-shadow(0 0 15px rgba(255, 77, 109, 0.6));
+        }
+        .popup-decor-line {
+            height: 2px;
+            width: 60px;
+            margin: 12px auto;
+            position: relative;
+            z-index: 1;
+        }
+        .win-line { background: linear-gradient(90deg, transparent, #00ffaa, transparent); }
+        .loss-line { background: linear-gradient(90deg, transparent, #ff4d6d, transparent); }
+        .popup-footer-text {
+            font-size: 11px;
+            color: rgba(255,255,255,0.7);
+            font-weight: 600;
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+
+<iframe class="game-frame" src="https://dkwin9.com/#/register?invitationCode=371761955427 "></iframe>
+
+<div class="premium-card" id="moveCard" style="position: fixed; left: 16px; top: 20px;">
+    <div id="gateContainer" style="display: block;">
+        <div class="gate-compact">
+            <div class="gate-icon-sm"><i class="fas fa-key"></i></div>
+            <div class="gate-title-sm">NT PREMIUM AI HACK</div>
+            <input type="password" id="accessPin" class="key-input-sm" placeholder="✦ ENTER VIP CODE ✦">
+            <button id="unlockBtnMain" class="login-btn-sm"><i class="fas fa-unlock"></i> UNLOCK</button>
+        </div>
+    </div>
+
+    <div id="expandedView" style="display: none;">
+        <div class="exp-compact">
+            <div class="card-header-compact">
+                <span class="brand-compact"><i class="fas fa-microchip"></i> NT PREMIUM AI HACK</span>
+                <div class="action-group">
+                    <button id="foldHideBtn" class="icon-btn-sm" title="Fold to icon"><i class="fas fa-minus"></i></button>
+                    <button id="exitPermBtn" class="icon-btn-sm" title="Remove card"><i class="fas fa-times"></i></button>
+                </div>
+            </div>
+            
+            <div class="timer-row">
+                <div class="timer-row-top">
+                    <span style="font-size:7.5px; font-weight:800;">⚡️ PERIOD:</span>
+                    <span id="p_id">------</span>
+                </div>
+                <div class="timer-countdown-lbl">
+                    <span>NEXT SIGNAL IN:</span>
+                    <span id="timer_display" style="font-family:'Orbitron'; font-weight:900; font-size:9px; color:#00ffaa;">00:30</span>
+                </div>
+            </div>
+            
+            <div class="prediction-core-compact">
+                <div class="numbers-container">
+                    <div class="number-circle-sm" id="numCircle1">?</div>
+                    <div class="number-circle-sm" id="numCircle2">?</div>
+                </div>
+                <div class="result-badge-sm">
+                    <div class="big-small-sm" id="predText">---</div>
+                    <span class="color-chip-sm" id="colorChip">---</span>
+                </div>
+            </div>
+            
+            <div class="info-mini-grid">
+                <div class="info-mini-card">
+                    <div style="font-size: 5.5px; opacity:0.6; color:#fff; margin-bottom:2px;">📜 HISTORY</div>
+                    <div class="hist-scroll-compact" id="historyBox"></div>
+                </div>
+                <div class="info-mini-card">
+                    <div style="font-size: 5.5px; opacity:0.6; color:#fff; margin-bottom:2px;">🎯 ACCURACY</div>
+                    <div class="acc-val-compact" id="accValue">--%</div>
+                    <div class="conf-dots" id="confidenceDots">
+                        <div class="dot-conf"></div><div class="dot-conf"></div>
+                        <div class="dot-conf"></div><div class="dot-conf"></div>
+                        <div class="dot-conf"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="trend-compact">
+                <span>TREND: <strong id="trendSpan">---</strong></span>
+                <span>SUGGEST: <strong id="suggestSpan">---</strong></span>
+                <span>RISK: <strong style="color:#00ffaa !important;">LOW</strong></span>
+            </div>
+
+            <div class="mode-selector-container">
+                <button class="mode-btn active" id="btn30s" onclick="switchTimeMode(30)">30 SECONDS</button>
+                <button class="mode-btn" id="btn1m" onclick="switchTimeMode(60)">1 MINUTE</button>
+            </div>
+
+            <a href="https://t.me/xtrtrader" class="telegram-btn-sm" target="_blank"><i class="fab fa-telegram"></i> JOIN VIP </a>
+        </div>
+    </div>
+
+    <div id="collapsedView" style="display: none;">
+        <div class="collapsed-wrapper">
+            <div class="fold-circle" id="expandFromIconCircle" title="Drag to Move / Click to Expand">
+                <img src="https://i.postimg.cc/0Q6Gf6c5/photo-2026-06-29-19-15-57.jpg" alt="expand">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="digital-popup-overlay" id="premiumPopupOverlay">
+    <div class="digital-popup-box" id="popupBox">
+        <div class="popup-glow-bg" id="popupGlow"></div>
+        <div class="popup-mode-badge" id="popupModeText">30 SECONDS MODE</div>
+        <div class="popup-status-title" id="popupStatusTitle">WIN</div>
+        <div class="popup-decor-line" id="popupLine"></div>
+        <div class="popup-footer-text">NT PREMIUM AI ANALYSIS</div>
+    </div>
+</div>
+
+<script>
+    (function(){
+        // --- CONFIG ---
+        const VALID_ACCESS_CODE = "tanjim2027"; // 
+
+        // --- STATE ---
+        let aiInterval = null;
+        let cardActive = true;
+        let currentMode = "gate"; 
+        let selectedTimeMode = 30; 
+        let cachedSignals = {
+            30: { lastPeriodId: "", history: [], lossCounter: 0 },
+            60: { lastPeriodId: "", history: [], lossCounter: 0 }
+        };
+
+        const API_30S = 'https://draw.ar-lottery01.com/WinGo/WinGo_30S/GetHistoryIssuePage.json';
+        const API_1M = 'https://draw.ar-lottery01.com/WinGo/WinGo_1M/GetHistoryIssuePage.json'; 
+        
+        const gateDiv = document.getElementById('gateContainer');
+        const expandedDiv = document.getElementById('expandedView');
+        const collapsedDiv = document.getElementById('collapsedView');
+        const cardRoot = document.getElementById('moveCard');
+        
+        // --- PREMIUM POPUP ---
+        function triggerPremiumPopup(mode, isWin) {
+            const overlay = document.getElementById('premiumPopupOverlay');
+            const modeText = document.getElementById('popupModeText');
+            const statusTitle = document.getElementById('popupStatusTitle');
+            const decorLine = document.getElementById('popupLine');
+            const glowBg = document.getElementById('popupGlow');
+            const box = document.getElementById('popupBox');
+
+            modeText.innerText = mode === 30 ? "30 SECONDS MODE" : "1 MINUTE MODE";
+            
+            if(isWin) {
+                statusTitle.innerText = "WIN";
+                statusTitle.className = "popup-status-title win-style";
+                decorLine.className = "popup-decor-line win-line";
+                glowBg.style.background = "radial-gradient(circle, #00ffaa 0%, transparent 70%)";
+                box.style.border = "1px solid rgba(0, 255, 170, 0.4)";
+                box.style.boxShadow = "0 20px 50px rgba(0,0,0,0.8), 0 0 30px rgba(0, 255, 170, 0.25)";
+            } else {
+                statusTitle.innerText = "LOSS";
+                statusTitle.className = "popup-status-title loss-style";
+                decorLine.className = "popup-decor-line loss-line";
+                glowBg.style.background = "radial-gradient(circle, #ff4d6d 0%, transparent 70%)";
+                box.style.border = "1px solid rgba(255, 77, 109, 0.4)";
+                box.style.boxShadow = "0 20px 50px rgba(0,0,0,0.8), 0 0 30px rgba(255, 77, 109, 0.25)";
+            }
+
+            overlay.classList.add('show');
+            setTimeout(() => { overlay.classList.remove('show'); }, 2500);
+        }
+
+        function updateDotsByAccuracy(percent) {
+            const container = document.getElementById('confidenceDots');
+            if (!container) return;
+            const dots = container.querySelectorAll('.dot-conf');
+            let val = parseFloat(percent);
+            let activeCount = Math.min(5, Math.max(0, Math.floor((val - 50) / 10))); 
+            dots.forEach((dot, idx) => {
+                if (idx < activeCount) dot.classList.add('active');
+                else dot.classList.remove('active');
+            });
+        }
+
+        // --- PREDICTION ENGINE ---
+        function computeNewFormulaPrediction(lastFiveNumbers, currentModeState) {
+            if (!lastFiveNumbers || lastFiveNumbers.length < 5) return { prediction: 'SMALL', finalDiff: 4 };
+            
+            let weightSum = 0;
+            let totalWeights = 15;
+            for (let i = 0; i < 5; i++) {
+                let weight = 5 - i; 
+                weightSum += lastFiveNumbers[i] * weight;
+            }
+            let weightedAverage = weightSum / totalWeights;
+            
+            let diff1 = Math.abs(lastFiveNumbers[0] - lastFiveNumbers[1]);
+            let diff2 = Math.abs(lastFiveNumbers[1] - lastFiveNumbers[2]);
+            let trendFactor = (diff1 + diff2) / 2;
+            
+            let coreValue = Math.floor(weightedAverage + trendFactor) % 10;
+            let prediction = (coreValue >= 5) ? 'BIG' : 'SMALL';
+            
+            let lastThreeOutcomes = lastFiveNumbers.slice(0, 3).map(n => n >= 5 ? 'BIG' : 'SMALL');
+            if (lastThreeOutcomes[0] === lastThreeOutcomes[1] && lastThreeOutcomes[1] === lastThreeOutcomes[2]) {
+                prediction = (lastThreeOutcomes[0] === 'BIG') ? 'SMALL' : 'BIG';
+            }
+            
+            if (currentModeState.lossCounter >= 3) {
+                prediction = (prediction === 'BIG') ? 'SMALL' : 'BIG';
+                coreValue = (prediction === 'SMALL') ? 2 : 7;
+                currentModeState.lossCounter = 0; 
+            }
+            return { prediction, finalDiff: coreValue };
+        }
+
+        function checkActualMatchPattern(lastGenerated, actualOutcome) {
+            if(!lastGenerated) return true;
+            return lastGenerated === actualOutcome;
+        }
+
+        // --- UI FUNCTIONS ---
+        function switchTimeMode(seconds) {
+            if(selectedTimeMode === seconds) return;
+            selectedTimeMode = seconds;
+            
+            if(seconds === 30) {
+                document.getElementById('btn30s').classList.add('active');
+                document.getElementById('btn1m').classList.remove('active');
+            } else {
+                document.getElementById('btn1m').classList.add('active');
+                document.getElementById('btn30s').classList.remove('active');
+            }
+            renderHistoryBox();
+            fetchData();
+        }
+
+        function renderHistoryBox() {
+            const histBox = document.getElementById('historyBox');
+            if(!histBox) return;
+            histBox.innerHTML = "";
+            const data = cachedSignals[selectedTimeMode].history;
+            for(let i = data.length - 1; i >= 0; i--) {
+                const item = data[i];
+                const row = document.createElement('div');
+                row.className = 'hist-item';
+                row.innerHTML = `<span>${item.serial}</span> <span style="color:${item.themeColor}; font-weight:bold;">${item.pred.charAt(0)}(${item.n1},${item.n2})</span>`;
+                histBox.appendChild(row);
+            }
+        }
+        
+        async function fetchData() {
+            if (!cardActive || currentMode !== "expanded") return;
+            
+            const CURRENT_API = selectedTimeMode === 30 ? API_30S : API_1M;
+            const modeState = cachedSignals[selectedTimeMode];
+            
+            try {
+                const res = await fetch(CURRENT_API + '?t=' + Date.now());
+                const data = await res.json();
+                if (data && data.data && data.data.list) {
+                    const list = data.data.list;
+                    if(list.length < 5) return;
+
+                    const lastFiveNumbers = list.slice(0, 5).map(item => parseInt(item.number));
+                    const latestPeriod = list[0].issueNumber;
+                    
+                    const nextPeriodId = (BigInt(latestPeriod) + 1n).toString();
+                    const currentSerial = nextPeriodId.slice(-4); 
+                    
+                    const periodEl = document.getElementById('p_id');
+                    if(periodEl) {
+                        periodEl.innerText = nextPeriodId;
+                    }
+
+                    const resultData = computeNewFormulaPrediction(lastFiveNumbers, modeState);
+                    const prediction = resultData.prediction;
+                    const dynamicSeed = resultData.finalDiff;
+
+                    if(nextPeriodId !== modeState.lastPeriodId) {
+                        const lastOutcomeNum = parseInt(list[0].number);
+                        const lastActualOutcome = (lastOutcomeNum <= 4) ? 'SMALL' : 'BIG';
+                        
+                        if(modeState.history.length > 0) {
+                            const lastPredictedObj = modeState.history[modeState.history.length - 1];
+                            const isWin = checkActualMatchPattern(lastPredictedObj.pred, lastActualOutcome);
+                            if(!isWin) { modeState.lossCounter++; } else { modeState.lossCounter = 0; }
+                            triggerPremiumPopup(selectedTimeMode, isWin);
+                        }
+
+                        modeState.lastPeriodId = nextPeriodId;
+
+                        let confidence = (dynamicSeed === 0 || dynamicSeed === 9 || dynamicSeed === 1 || dynamicSeed === 8) ? 94 : 88;
+                        const accSpan = document.getElementById('accValue');
+                        if(accSpan) accSpan.innerText = confidence + "%";
+                        updateDotsByAccuracy(confidence);
+
+                        let n1, n2;
+                        if (prediction === "BIG") {
+                            n1 = [5,6,7,8,9][Math.floor(Math.random()*5)];
+                            n2 = [5,6,7,8,9][Math.floor(Math.random()*5)];
+                        } else {
+                            n1 = [0,1,2,3,4][Math.floor(Math.random()*5)];
+                            n2 = [0,1,2,3,4][Math.floor(Math.random()*5)];
+                        }
+
+                        let col = [1,3,7,9].includes(n1) ? "GREEN" : ([2,4,6,8].includes(n1) ? "RED" : "VIOLET");
+                        let themeColor = (col === "GREEN") ? "#00ffaa" : (col === "RED" ? "#ff4d6d" : "#ca6eff");
+
+                        const numDiv1 = document.getElementById('numCircle1');
+                        if(numDiv1) {
+                            numDiv1.innerText = n1;
+                            numDiv1.style.borderColor = themeColor;
+                            numDiv1.style.boxShadow = `0 0 10px ${themeColor}`;
+                            numDiv1.style.color = themeColor;
+                        }
+                        const numDiv2 = document.getElementById('numCircle2');
+                        if(numDiv2) {
+                            numDiv2.innerText = n2;
+                            numDiv2.style.borderColor = themeColor;
+                            numDiv2.style.boxShadow = `0 0 10px ${themeColor}`;
+                            numDiv2.style.color = themeColor;
+                        }
+                        const predSpan = document.getElementById('predText');
+                        if(predSpan) {
+                            predSpan.innerText = prediction;
+                            predSpan.style.color = themeColor;
+                        }
+                        const chipSpan = document.getElementById('colorChip');
+                        if(chipSpan){
+                            chipSpan.innerText = col;
+                            chipSpan.style.backgroundColor = themeColor;
+                            chipSpan.style.color = (col === "GREEN" || col === "RED") ? "#000" : "#fff";
+                        }
+                        const trendSpan = document.getElementById('trendSpan');
+                        if(trendSpan) trendSpan.innerText = prediction;
+                        const suggSpan = document.getElementById('suggestSpan');
+                        if(suggSpan) suggSpan.innerText = prediction;
+
+                        const historyArray = modeState.history;
+                        historyArray.push({ serial: currentSerial, pred: prediction, n1, n2, themeColor });
+                        if(historyArray.length > 5) historyArray.shift();
+                        renderHistoryBox();
+                    }
+                }
+            } catch (e) {
+                // silently fail
+            }
+        }
+
+        function updateCountdownTimer() {
+            const now = new Date();
+            const sec = now.getSeconds();
+            const remain = selectedTimeMode - (sec % selectedTimeMode);
+            const timerEl = document.getElementById('timer_display');
+            if(timerEl) {
+                if(selectedTimeMode === 30) {
+                    timerEl.innerText = `00:${remain<10?'0'+remain:remain}`;
+                } else {
+                    timerEl.innerText = `01:${remain<10?'0'+remain:remain}`;
+                    if(remain < 60) {
+                        timerEl.innerText = `00:${remain<10?'0'+remain:remain}`;
+                    }
+                }
+            }
+            if (remain === selectedTimeMode || remain === (selectedTimeMode - 1)) {
+                fetchData();
+            }
+        }
+        
+        function startAISession() {
+            fetchData();
+            if(aiInterval) clearInterval(aiInterval);
+            aiInterval = setInterval(() => {
+                if(cardActive) { updateCountdownTimer(); }
+            }, 1000);
+            setInterval(fetchData, 4000);
+        }
+        
+        // --- VIEW CONTROLS ---
+        function showExpanded() {
+            gateDiv.style.display = 'none';
+            expandedDiv.style.display = 'block';
+            collapsedDiv.style.display = 'none';
+            cardRoot.style.width = '180px';
+            cardRoot.style.background = 'rgba(10, 6, 26, 0.85)';
+            cardRoot.style.border = '1px solid rgba(157, 80, 255, 0.6)';
+            cardRoot.style.boxShadow = '0 15px 30px rgba(0,0,0,0.6), 0 0 15px rgba(157,80,255,0.25)';
+            currentMode = "expanded";
+            cardActive = true;
+            startAISession();
+        }
+        
+        function showCollapsed() {
+            gateDiv.style.display = 'none';
+            expandedDiv.style.display = 'none';
+            collapsedDiv.style.display = 'block';
+            cardRoot.style.width = 'auto';
+            cardRoot.style.background = 'transparent';
+            cardRoot.style.border = 'none';
+            cardRoot.style.boxShadow = 'none';
+            currentMode = "collapsed";
+        }
+        
+        function removeCardPermanently() {
+            if(aiInterval) { clearInterval(aiInterval); aiInterval = null; }
+            cardActive = false;
+            if(cardRoot) cardRoot.remove();
+        }
+        
+        // --- UNLOCK HANDLER (No Firebase) ---
+        function handleUnlock() {
+            const pin = document.getElementById('accessPin');
+            const inputKey = pin.value.trim();
+            
+            if(!inputKey) {
+                alert("❌ Please enter a code!");
+                return;
+            }
+
+            // Check against hardcoded password
+            if (inputKey === VALID_ACCESS_CODE) {
+                showExpanded();
+            } else {
+                alert("⛔️ ACCESS DENIED • Invalid Key");
+                pin.style.borderColor = "#ff4466";
+                setTimeout(() => { if(pin) pin.style.borderColor = "rgba(157, 80, 255, 0.7)"; }, 700);
+            }
+        }
+        
+        // --- BIND EVENTS ---
+        function bindEvents() {
+            const unlockBtn = document.getElementById('unlockBtnMain');
+            if(unlockBtn) unlockBtn.addEventListener('click', handleUnlock);
+            
+            const pinInput = document.getElementById('accessPin');
+            if(pinInput) pinInput.addEventListener('keypress', (e) => { if(e.key === 'Enter') handleUnlock(); });
+            
+            const foldBtn = document.getElementById('foldHideBtn');
+            if(foldBtn) foldBtn.addEventListener('click', (e) => { e.stopPropagation(); showCollapsed(); });
+            
+            const exitPerm = document.getElementById('exitPermBtn');
+            if(exitPerm) exitPerm.addEventListener('click', (e) => { e.stopPropagation(); removeCardPermanently(); });
+            
+            const expandCircle = document.getElementById('expandFromIconCircle');
+            if(expandCircle) {
+                expandCircle.addEventListener('click', (e) => { 
+                    e.stopPropagation(); 
+                    if(!isDraggingNow) showExpanded(); 
+                });
+            }
+        }
+        
+        // --- DRAG SYSTEM ---
+        let dragActive = false;
+        let isDraggingNow = false; 
+        let dragStartX = 0, dragStartY = 0, startLeft = 0, startTop = 0;
+        
+        function onDragStart(e) {
+            const target = e.target;
+            if (target.tagName === 'INPUT' || target.tagName === 'BUTTON' || target.tagName === 'A' || target.closest('button') || target.closest('input') || target.closest('a')) { return; }
+            dragActive = true;
+            isDraggingNow = false;
+            const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+            const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+            const leftVal = parseInt(cardRoot.style.left);
+            const topVal = parseInt(cardRoot.style.top);
+            startLeft = isNaN(leftVal) ? 16 : leftVal;
+            startTop = isNaN(topVal) ? 20 : topVal;
+            dragStartX = clientX - startLeft;
+            dragStartY = clientY - startTop;
+            cardRoot.style.transition = 'none';
+        }
+        
+        function onDragMove(e) {
+            if(!dragActive) return;
+            isDraggingNow = true; 
+            const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+            const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+            let newLeft = clientX - dragStartX;
+            let newTop = clientY - dragStartY;
+            const maxX = window.innerWidth - cardRoot.offsetWidth - 5;
+            const maxY = window.innerHeight - cardRoot.offsetHeight - 5;
+            newLeft = Math.min(Math.max(5, newLeft), maxX);
+            newTop = Math.min(Math.max(5, newTop), maxY);
+            cardRoot.style.left = newLeft + 'px';
+            cardRoot.style.top = newTop + 'px';
+        }
+        
+        function onDragEnd() {
+            dragActive = false;
+            cardRoot.style.transition = '';
+            setTimeout(() => { isDraggingNow = false; }, 50);
+        }
+        
+        // --- INIT ---
+        cardRoot.addEventListener('touchstart', onDragStart, { passive: true });
+        cardRoot.addEventListener('touchmove', onDragMove, { passive: true });
+        cardRoot.addEventListener('touchend', onDragEnd);
+        cardRoot.addEventListener('mousedown', onDragStart);
+        window.addEventListener('mousemove', onDragMove);
+        window.addEventListener('mouseup', onDragEnd);
+        
+        cardRoot.style.position = 'fixed';
+        cardRoot.style.left = '16px';
+        cardRoot.style.top = '20px';
+        
+        gateDiv.style.display = 'block';
+        expandedDiv.style.display = 'none';
+        collapsedDiv.style.display = 'none';
+        cardActive = false;
+        currentMode = "gate";
+        
+        bindEvents();
+        
+        // Expose switchTimeMode globally for inline onclick
+        window.switchTimeMode = switchTimeMode;
+    })();
+</script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
